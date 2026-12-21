@@ -12,7 +12,7 @@ Until the package is on Typst Universe, clone it into Typst's local packages
 (this is the path on Linux; Typst's documentation gives the others):
 
 ```bash
-git clone --branch v0.3.0 https://github.com/DCPRevere/revere \
+git clone --branch v0.3.0 https://github.com/DCPRevere/typst-revere \
   ~/.local/share/typst/packages/preview/revere/0.3.0
 ```
 
