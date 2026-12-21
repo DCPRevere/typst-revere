@@ -1,0 +1,16 @@
+[package]
+name = "revere"
+version = "0.3.0"
+entrypoint = "lib.typ"
+compiler = "0.15.0"
+description = "Typeset Latin liturgy beside a vernacular translation."
+authors = ["D C P Revere <@DCPRevere>"]
+license = "MIT"
+repository = "https://github.com/DCPRevere/revere"
+keywords = ["liturgy", "latin", "bilingual", "catholic", "missal", "typography"]
+categories = ["layout", "text"]
+exclude = ["/.github", "/showcase.typ", "/smoke", "/tests"]
+
+[tool.package-check.lints]
+# Named after the printed sigla, V and R.
+"src/kebab-case" = { allow.matches = ["sym-[VR]"] }

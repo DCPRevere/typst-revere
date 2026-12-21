@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="60" viewBox="0 0 400 60">
+  <!-- A placeholder for a score: a four-line chant staff with a caption. Not music. -->
+  <g stroke="#9F1D35" stroke-width="0.8">
+    <line x1="0" y1="12" x2="400" y2="12"/>
+    <line x1="0" y1="22" x2="400" y2="22"/>
+    <line x1="0" y1="32" x2="400" y2="32"/>
+    <line x1="0" y1="42" x2="400" y2="42"/>
+  </g>
+  <text x="200" y="30" font-family="serif" font-size="11" text-anchor="middle" fill="#1a1a1a">score image supplied by the document</text>
+</svg>
